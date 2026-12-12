@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Visualizou, Matriculou: 120 mensagens de WhatsApp para a matrícula da sua escola</title>
+<meta name="description" content="Perguntou o valor e sumiu? O kit com 120 mensagens de WhatsApp prontas para escolas e cursos, do primeiro oi ao retorno de quem parou de responder. R$ 37, pagamento único, garantia de 7 dias.">
+<meta name="theme-color" content="#0B141A">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Visualizou, Fechou">
+<meta property="og:title" content="Perguntou o valor e sumiu? Visualizou, Matriculou">
+<meta property="og:description" content="120 mensagens de WhatsApp prontas para a sua escola transformar “quanto é a mensalidade?” em matrícula. R$ 37, pagamento único.">
+<!-- [FABIO: depois de publicar, troque "og.png" pelo endereço completo, ex.: https://seudominio.com.br/og.png, e preencha og:url] -->
+<meta property="og:image" content="https://matriculou.studiovalp.com.br/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- PIXEL META: colar aqui -->
+
+<link rel="preload" href="fontes/BricolageGrotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fontes/InstrumentSans.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Bricolage";src:url("fontes/BricolageGrotesque.woff2") format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:"Instrument";src:url("fontes/InstrumentSans.woff2") format("woff2");font-weight:400 700;font-display:swap}
+:root{
+  --tinta:#0B141A;--tinta-2:#111B21;--tinta-3:#202C33;--visto:#53BDEB;--limao:#E6FF4B;--balao:#005C4B;
+  --balao-claro:#D9FDD3;--papel:#F2F5F3;--cinza:#8696A0;--branco:#E9EDEF;--alerta:#FF5C5C;
+  --cinza-papel:#51626B;--linha:#22303a;--linha-papel:#D5DCD8;
+  --display:"Bricolage",system-ui,sans-serif;--texto:"Instrument",system-ui,sans-serif;
+  --saida:cubic-bezier(.16,1,.3,1);
+  --pad:clamp(72px,11vw,136px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scrollbar-color:var(--tinta-3) var(--tinta)}
+body{margin:0;background:var(--tinta);color:var(--branco);font:400 1.0625rem/1.55 var(--texto);-webkit-font-smoothing:antialiased;caret-color:var(--visto)}
+::selection{background:var(--visto);color:var(--tinta)}
+:focus-visible{outline:2px solid var(--visto);outline-offset:3px;border-radius:6px}
+h1,h2,h3,p,ul,ol,figure,dl,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:1;letter-spacing:-.035em;text-wrap:balance}
+h2{font-size:clamp(2.1rem,7.4vw,3.6rem)}
+h3{font-size:1.45rem;font-weight:700;letter-spacing:-.025em;line-height:1.1}
+.c{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding-block:var(--pad)}
+.lead{font-size:clamp(1.125rem,2.2vw,1.3rem);line-height:1.5;color:#C6D0D5;max-width:36em;text-wrap:pretty}
+.cz{color:var(--cinza)}
+.az{color:var(--visto)}
+.vm{color:var(--alerta)}
+.vv{width:1.15em;height:.75em;flex:none;fill:none;stroke:currentColor;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.02em}
+
+/* botão */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:60px;padding:14px 30px;border-radius:999px;background:var(--limao);color:var(--tinta);font:700 1.1875rem/1.1 var(--texto);letter-spacing:-.01em;text-decoration:none;box-shadow:0 8px 22px -10px rgba(0,0,0,.7);transition:transform .25s var(--saida),box-shadow .25s var(--saida)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 28px -10px rgba(0,0,0,.8)}
+.btn:active{transform:translateY(0) scale(.985)}
+.btn .vv{color:var(--tinta);width:1.25em;height:.82em}
+.micro{font-size:.9375rem;color:var(--cinza);line-height:1.45}
+.micro b{color:var(--branco);font-weight:600}
+
+/* topo */
+.topo{display:flex;align-items:center;justify-content:space-between;padding-block:18px}
+.logo{display:inline-flex;align-items:center;gap:.35em;font:800 1.3rem/1 var(--display);letter-spacing:-.04em;text-decoration:none;color:var(--branco)}
+.logo i{font-style:normal;color:var(--cinza)}
+.logo .vv{color:var(--visto);width:1.2em;height:.78em;margin-left:.1em}
+.topo-cta{display:none;font-weight:600;font-size:1rem;text-decoration:none;padding:10px 18px;border-radius:999px;border:1px solid var(--tinta-3);transition:border-color .2s,color .2s}
+.topo-cta:hover{border-color:var(--limao);color:var(--limao)}
+
+/* dobra */
+.dobra{padding-block:clamp(12px,3vw,40px) var(--pad)}
+.dobra-grade{display:grid;gap:28px}
+.dobra h1{font-size:clamp(3rem,13.4vw,6rem);line-height:.94;letter-spacing:-.04em}
+.dobra .lead{margin-bottom:26px}
+.dobra .btn{width:100%}
+.dobra .micro{margin-top:16px}
+.produto{font:600 1rem/1.3 var(--texto);color:var(--cinza);margin-top:18px}
+.produto b{color:var(--branco);font-weight:600}
+
+/* conversa */
+.chat{background:var(--tinta);border:1px solid var(--tinta-3);border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.chat-topo{display:flex;align-items:center;gap:12px;padding:12px 16px;background:var(--tinta-3)}
+.avatar{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#3B4A54;color:#CFD9DE;font:700 1rem/1 var(--display)}
+.chat-topo strong{display:block;font-weight:600;font-size:1rem;line-height:1.25}
+.chat-topo span.st{display:block;font-size:.8125rem;color:var(--cinza);line-height:1.3}
+.chat-corpo{display:flex;flex-direction:column;gap:8px;padding:16px 14px 18px}
+.dia{align-self:center;font-size:.75rem;font-weight:500;color:var(--cinza);background:var(--tinta-2);border:1px solid var(--tinta-3);padding:4px 12px;border-radius:8px;margin-bottom:4px}
+.msg{position:relative;max-width:86%;padding:8px 11px 8px 12px;border-radius:12px;font-size:1rem;line-height:1.4;box-shadow:0 1px 1px rgba(0,0,0,.25);white-space:pre-line;overflow-wrap:anywhere}
+.msg.in{align-self:flex-start;background:var(--tinta-3);border-top-left-radius:3px}
+.msg.out{align-self:flex-end;background:var(--balao);border-top-right-radius:3px;color:#F1F6F4}
+.meta{float:right;display:inline-flex;align-items:center;gap:4px;margin:7px -2px -3px 12px;font-size:.6875rem;line-height:1;color:rgba(233,237,239,.7);white-space:nowrap}
+.meta .vv{color:var(--cinza);width:1.5em;height:.98em;transition:color .5s ease}
+.msg.out .meta{color:rgba(241,246,244,.82)}.msg.out .meta .vv{color:rgba(233,237,239,.7)}
+.msg.out .meta .vv.lido,.vv.lido{color:var(--visto)}
+.fim{display:grid;margin-top:6px}
+.fim>*{grid-area:1/1}
+.sumiu{justify-self:center;align-self:center;text-align:center;font-size:.9375rem;line-height:1.35;color:var(--cinza);background:var(--tinta-2);border:1px solid var(--tinta-3);padding:9px 16px;border-radius:12px}
+.sumiu b{display:block;font:800 1.5rem/1.05 var(--display);letter-spacing:-.03em;color:var(--branco)}
+.pontos{align-self:start;justify-self:start;display:inline-flex;gap:5px;padding:14px 14px;background:var(--tinta-3);border-radius:12px;border-top-left-radius:3px;opacity:0;visibility:hidden}
+.pontos i{width:7px;height:7px;border-radius:50%;background:var(--cinza)}
+.nota-ex{font-size:.8125rem;color:var(--cinza);margin-top:12px}
+
+/* virada */
+.virada{background:var(--tinta-2)}
+.virada-grade{display:grid;gap:36px}
+.virada h2{margin-bottom:22px}
+.passos{display:grid;gap:0;margin-top:30px;border-top:1px solid var(--linha)}
+.passos li{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;padding:16px 0;border-bottom:1px solid var(--linha)}
+.passos .hora{font:700 1rem/1.5 var(--display);color:var(--visto);font-variant-numeric:tabular-nums}
+.passos b{font-weight:600}
+.passos li>span:last-child{color:var(--cinza);grid-column:2;font-size:1rem}
+.marcada{align-self:center;display:inline-flex;align-items:center;gap:8px;font-size:.875rem;font-weight:600;color:var(--tinta);background:var(--limao);padding:7px 14px;border-radius:999px;margin-top:6px}
+
+/* para quem */
+.quem-grade{display:grid;gap:40px}
+.quem h2{margin-bottom:22px}
+.caixa{border:1px solid var(--tinta-3);border-radius:22px;overflow:hidden;background:var(--tinta-2)}
+.caixa-topo{display:flex;justify-content:space-between;align-items:baseline;padding:16px 18px 12px;font:800 1.35rem/1 var(--display);letter-spacing:-.03em}
+.caixa-topo small{font:500 .8125rem/1 var(--texto);letter-spacing:0;color:var(--cinza)}
+.contato{display:grid;grid-template-columns:46px 1fr auto;gap:2px 12px;align-items:center;padding:12px 18px;border-top:1px solid var(--linha)}
+.contato .avatar{width:46px;height:46px;grid-row:1/3}
+.contato strong{font-weight:600;font-size:1rem;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.contato time{font-size:.75rem;color:var(--cinza);white-space:nowrap}
+.contato p{grid-column:2/4;font-size:.9375rem;line-height:1.35;color:var(--cinza);display:flex;gap:5px;align-items:center;min-width:0}
+.contato p span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.contato p .vv{color:var(--visto);width:1.3em;height:.85em}
+.a1{background:#24505F;color:#BFE6F5}.a2{background:#4B4A2A;color:#EAF0A8}.a3{background:#5A2F3A;color:#F6C7CF}.a4{background:#1F4D43;color:#BDEBDD}.a5{background:#3C3A63;color:#D2CFF5}
+.tipos{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.tipos li{font-size:.9375rem;font-weight:500;padding:7px 14px;border-radius:999px;border:1px solid var(--tinta-3);color:#C6D0D5}
+.frase{font:700 clamp(1.5rem,4.6vw,2.1rem)/1.1 var(--display);letter-spacing:-.03em;margin-top:34px;text-wrap:balance}
+
+/* o que vem (claro) */
+.kit{background:var(--papel);color:var(--tinta)}
+.kit ::selection{background:var(--tinta);color:var(--papel)}
+.kit h2{margin-bottom:18px}
+.kit .lead{color:#33434B}
+.itens{margin-top:40px;border-top:1.5px solid var(--tinta)}
+.item{display:grid;gap:8px;padding:24px 0;border-bottom:1px solid var(--linha-papel)}
+.item-cab{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.item h3{font-size:clamp(1.5rem,4.4vw,1.9rem)}
+.tag{font-size:.75rem;font-weight:600;letter-spacing:.02em;padding:4px 10px;border-radius:999px;border:1px solid #9DABA5;color:#33434B;white-space:nowrap}
+.tag.bonus{background:var(--tinta);border-color:var(--tinta);color:var(--limao)}
+.item p{color:#33434B;max-width:38em}
+.item p b{color:var(--tinta);font-weight:700}
+.atalho{display:inline-block;font-weight:600;background:#fff;border:1px solid var(--linha-papel);border-radius:8px;padding:1px 8px;color:var(--tinta);white-space:nowrap}
+.momentos{margin-top:14px;display:grid;gap:6px;counter-reset:m}
+.momentos li{counter-increment:m;display:grid;grid-template-columns:1.6em 1fr;align-items:baseline;font-size:1rem;line-height:1.35;color:var(--tinta);font-weight:500}
+.momentos li::before{content:counter(m);font:800 1rem/1 var(--display);color:#0A7A63}
+.oferta{margin-top:48px;background:var(--tinta);color:var(--branco);border-radius:26px;padding:30px 24px 28px;display:grid;gap:22px}
+.oferta h3{font-size:clamp(1.6rem,5vw,2.2rem);font-weight:800;letter-spacing:-.035em}
+.preco{display:flex;align-items:flex-end;gap:14px}
+.preco strong{font:800 clamp(4.2rem,17vw,6rem)/.82 var(--display);letter-spacing:-.04em;color:var(--branco);white-space:nowrap}
+.preco strong small{font-size:.42em;letter-spacing:-.02em;margin-right:.12em;color:var(--cinza)}
+.preco span{font-size:.9375rem;line-height:1.35;color:var(--cinza);padding-bottom:2px}
+.oferta .btn{width:100%}
+
+/* por dentro */
+.dentro h2{margin-bottom:18px}
+.exemplos{display:grid;gap:34px;margin-top:44px}
+.ex{display:grid;gap:12px;align-content:start}
+.ex-cab{display:grid;gap:3px}
+.ex-cab b{font:700 1.25rem/1.15 var(--display);letter-spacing:-.025em}
+.ex-cab span{font-size:.9375rem;color:var(--cinza);line-height:1.4}
+.ex .msg{max-width:100%;align-self:start;justify-self:start;font-size:1.0625rem;padding:11px 13px 10px 14px}
+.var{font-weight:600;color:#fff;border-bottom:1.5px dashed var(--visto);padding-bottom:1px}
+.ex-cab em{font-style:normal;color:var(--visto);font-weight:600}
+
+/* gerador */
+.gerador{background:var(--tinta-2)}
+.gerador-grade{display:grid;gap:34px}
+.gerador h2{margin-bottom:18px}
+.campos{display:grid;gap:14px;margin-top:28px}
+.campo{display:grid;gap:6px}
+.campo label{font-size:.9375rem;font-weight:600;color:#C6D0D5}
+.campo input{width:100%;font:500 1.125rem/1.2 var(--texto);color:var(--branco);background:var(--tinta);border:1.5px solid var(--tinta-3);border-radius:14px;padding:16px 16px;transition:border-color .2s,box-shadow .2s}
+.campo input::placeholder{color:#7C8C96}
+.campo input:hover{border-color:#34454F}
+.campo input:focus{outline:none;border-color:var(--visto);}
+.saida{display:grid;gap:18px;align-content:start}
+.saida-item{display:grid;gap:8px;justify-items:end}
+.saida-item .rot{justify-self:start;font-size:.875rem;color:var(--cinza)}
+.saida-item .rot b{color:var(--branco);font-weight:600}
+.saida-item .msg{max-width:100%;font-size:1.0625rem;padding:11px 13px 10px 14px}
+.copiar{font:600 .9375rem/1 var(--texto);color:var(--branco);background:none;border:1px solid var(--tinta-3);border-radius:999px;padding:10px 16px;min-height:40px;cursor:pointer;transition:border-color .2s,color .2s,background .2s}
+.copiar:hover{border-color:var(--visto);color:var(--visto)}
+.copiar.ok{background:var(--visto);border-color:var(--visto);color:var(--tinta)}
+.var.vivo{transition:background .6s ease}
+.var.pisca{background:rgba(83,189,235,.35);transition:none}
+
+/* quem fez */
+.autor-grade{display:grid;gap:28px}
+.autor h2{margin-bottom:22px}
+.autor-id{display:flex;align-items:center;gap:14px;margin-top:28px}
+.autor-id .avatar{width:56px;height:56px;font-size:1.4rem;background:var(--balao);color:#D9FDD3}
+.autor-id strong{display:block;font-weight:600}
+.autor-id span{font-size:.9375rem;color:var(--cinza)}
+.autor-extra{margin-top:18px;color:#C6D0D5}
+.autor-extra:empty,.autor-foto:empty{display:none}
+.difs{display:grid;gap:0;border-top:1px solid var(--linha)}
+.difs li{padding:20px 0;border-bottom:1px solid var(--linha)}
+.difs b{display:block;font:700 1.3rem/1.15 var(--display);letter-spacing:-.025em;margin-bottom:6px}
+.difs span{color:var(--cinza)}
+
+/* a conta */
+.conta{background:var(--tinta-2)}
+.conta-grade{display:grid;gap:34px}
+.conta h2{margin-bottom:22px}
+.calc{border:1px solid var(--tinta-3);border-radius:22px;padding:24px 22px;background:var(--tinta);display:grid;gap:20px}
+.calc .campo input{font:800 1.75rem/1 var(--display);letter-spacing:-.03em;padding:14px 16px 14px 58px}
+.calc .campo{position:relative}
+.calc .campo i{position:absolute;left:18px;bottom:17px;font:700 1.125rem/1 var(--display);font-style:normal;color:var(--cinza);pointer-events:none}
+.calc output{display:block;font-size:1.0625rem;line-height:1.5;color:#C6D0D5}
+.calc output b{display:block;font:800 clamp(1.7rem,6vw,2.4rem)/1.05 var(--display);letter-spacing:-.035em;color:var(--branco);margin:6px 0 8px}
+.calc output b u{text-decoration:none;color:var(--limao)}
+
+/* garantia */
+.garantia-bloco{display:grid;gap:22px;border:1.5px solid var(--visto);border-radius:26px;padding:30px 24px}
+.garantia-bloco h2{font-size:clamp(2rem,7vw,3.2rem)}
+.garantia-bloco h2 span{color:var(--visto);display:inline-block}
+
+/* faq */
+.faq{background:var(--tinta-2)}
+.faq-grade{display:grid;gap:30px}
+.faq details{border-bottom:1px solid var(--linha)}
+.faq details:first-of-type{border-top:1px solid var(--linha)}
+.faq summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr 22px;gap:16px;align-items:center;padding:20px 0;font:700 1.25rem/1.2 var(--display);letter-spacing:-.02em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";width:18px;height:18px;justify-self:end;background:linear-gradient(var(--visto),var(--visto)) center/100% 2.5px no-repeat,linear-gradient(var(--visto),var(--visto)) center/2.5px 100% no-repeat;border-radius:2px;transition:transform .35s var(--saida)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq summary:hover{color:var(--visto)}
+.faq details p{padding:0 0 22px;color:#C6D0D5;max-width:40em}
+
+/* final */
+.final{text-align:left;padding-bottom:calc(var(--pad) + 20px)}
+.final h2{font-size:clamp(2.5rem,10vw,5rem);line-height:.96;letter-spacing:-.04em;margin-bottom:22px;max-width:14em}
+.final .lead{margin-bottom:30px}
+.final .btn{width:100%}
+.final .micro{margin-top:16px}
+
+/* rodapé */
+footer{border-top:1px solid var(--linha);padding:36px 0 120px;font-size:.875rem;color:var(--cinza);line-height:1.6}
+footer .c{display:grid;gap:14px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+footer nav a{color:var(--branco)}
+.pendente{color:var(--limao)}
+
+/* barra fixa (celular) */
+.barra{position:fixed;inset:auto 0 0 0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(11,20,26,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--tinta-3);transition:transform .45s var(--saida)}
+.barra.fora{transform:translateY(110%)}
+.barra div{line-height:1.15}
+.barra strong{display:block;font:800 1.5rem/1 var(--display);letter-spacing:-.03em}
+.barra span{font-size:.8125rem;color:var(--cinza)}
+.barra .btn{min-height:52px;padding:12px 24px;font-size:1.0625rem;box-shadow:none}
+
+/* animação da conversa: o padrão é tudo visível; o script esconde e toca */
+.tocar [data-p]{opacity:0;transform:translateY(8px) scale(.97);transform-origin:100% 0}
+.tocar .msg.in[data-p]{transform-origin:0 0}
+.tocar [data-p].on{opacity:1;transform:none;transition:opacity .45s var(--saida),transform .55s var(--saida)}
+.pontos.on{opacity:1;visibility:visible}
+.pontos.on i{animation:pt 1s infinite ease-in-out}
+.pontos.on i:nth-child(2){animation-delay:.15s}.pontos.on i:nth-child(3){animation-delay:.3s}
+@keyframes pt{0%,60%,100%{transform:none;opacity:.5}30%{transform:translateY(-4px);opacity:1}}
+
+@media (min-width:700px){
+  .dobra .btn,.final .btn,.oferta .btn{width:auto}
+  .campos{grid-template-columns:1fr 1fr}
+  .exemplos{grid-template-columns:1fr 1fr;gap:44px 40px}
+  .momentos{grid-template-columns:1fr 1fr;grid-template-rows:repeat(4,auto);grid-auto-flow:column;column-gap:28px}
+  .item-cab{flex-direction:column;align-items:flex-start;align-self:start;gap:10px}
+  .item{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:8px 40px;padding:30px 0}
+  .oferta{grid-template-columns:1fr auto;align-items:center;padding:40px 44px;gap:28px 40px}
+  .oferta .micro{grid-column:1/-1}
+  .garantia-bloco{padding:48px 52px}
+}
+@media (min-width:920px){
+  body{font-size:1.125rem}
+  .topo{padding-block:26px}
+  .topo-cta{display:inline-block}
+  .barra{display:none}
+  footer{padding-bottom:48px}
+  .dobra-grade{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);grid-template-areas:"h chat" "t chat";column-gap:72px;row-gap:30px;align-items:start;padding-top:36px}
+  .dobra h1{grid-area:h;align-self:end;font-size:clamp(4.4rem,7.4vw,6rem);letter-spacing:-.022em}
+  h2{letter-spacing:-.028em}
+  .final h2{letter-spacing:-.025em}
+  .dobra-texto{grid-area:t}
+  .dobra .chat-col{grid-area:chat;align-self:center}
+  .virada-grade{grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:80px;align-items:center}
+  .quem-grade{grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:80px;align-items:center}
+  .gerador-grade{grid-template-columns:minmax(0,1fr) minmax(0,460px);gap:80px;align-items:start}
+  .autor-grade{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:80px;align-items:start}
+  .conta-grade{grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:80px;align-items:center}
+  .faq-grade{grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:80px;align-items:start}
+  .faq-grade h2{position:sticky;top:40px}
+  .garantia-bloco{grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .exemplos{grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 72px}
+  .chat-corpo{padding:20px 18px 22px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="vv" viewBox="0 0 34 22"><path d="M2 12l6 6L20 3"/><path d="M14.5 16.2l1.8 1.8L31.5 3"/></symbol></svg>
+
+<header class="c topo">
+  <a class="logo" href="#" aria-label="Visualizou, Fechou"><i>visualizou,</i> fechou <svg class="vv" aria-hidden="true"><use href="#vv"/></svg></a>
+  <a class="topo-cta" href="#checkout-kiwify" data-checkout>Quero o kit por R$ 37</a>
+</header>
+
+<main>
+<!-- DOBRA INICIAL -->
+<section class="dobra">
+  <div class="c dobra-grade">
+    <h1>Perguntou o valor e <span class="vm">sumiu?</span></h1>
+
+    <div class="chat-col">
+      <div class="chat" id="chat-dor" role="img" aria-label="Conversa de exemplo: a mãe pergunta a mensalidade, a escola responde só com o preço, a mensagem é visualizada e ninguém responde mais.">
+        <div class="chat-topo">
+          <span class="avatar a1">C</span>
+          <div><strong>Carla (mãe do Pedro)</strong><span class="st" data-st>visto por último hoje às 09:12</span></div>
+        </div>
+        <div class="chat-corpo">
+          <p class="dia">Segunda-feira</p>
+          <div class="msg in">Oi, boa tarde! Quanto é a mensalidade do inglês pro meu filho? Ele tem 9 anos<span class="meta">14:02</span></div>
+          <div class="msg out" data-p>Boa tarde! A mensalidade é R$ 389 e a matrícula R$ 150.<span class="meta">14:47 <svg class="vv lido" data-vv aria-hidden="true"><use href="#vv"/></svg></span></div>
+          <div class="fim">
+            <div class="pontos" data-pontos aria-hidden="true"><i></i><i></i><i></i></div>
+            <p class="sumiu" data-p><b>Visualizou. E <span class="vm">sumiu</span>.</b>6 dias sem resposta</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="dobra-texto">
+      <p class="lead">A Carla recebeu um preço e mais nada. O <b style="color:var(--branco)">Visualizou, Matriculou</b> é o kit com <b style="color:var(--branco)">120 mensagens de WhatsApp prontas</b> para a sua escola, do primeiro “oi” ao retorno de quem parou de responder.</p>
+      <a class="btn cta" href="#checkout-kiwify" data-checkout>Quero o kit por R$ 37 <svg class="vv" aria-hidden="true"><use href="#vv"/></svg></a>
+      <p class="micro"><b>R$ 37, pagamento único.</b> Pix ou cartão, acesso imediato e 7 dias de garantia.</p>
+    </div>
+  </div>
+</section>
+
+<!-- A VIRADA -->
+<section class="virada">
+  <div class="c virada-grade">
+    <div>
+      <h2>A matrícula mora na <span class="az">segunda mensagem.</span></h2>
+      <p class="lead">Um número solto não pede resposta. A mãe lê, compara com outro número solto de outra escola e segue a vida. Veja a mesma conversa com as mensagens do kit.</p>
+      <ol class="passos">
+        <li><span class="hora">14:04</span><b>Respondeu em 2 minutos, com nome.</b><span>Momento 1: primeira resposta em 5 minutos.</span></li>
+        <li><span class="hora">14:04</span><b>Perguntou antes de falar de preço.</b><span>Momento 2: descobrir antes de oferecer.</span></li>
+        <li><span class="hora">14:06</span><b>Deu o valor junto com o próximo passo.</b><span>Momentos 3 e 4: o valor e o convite para a aula experimental.</span></li>
+      </ol>
+    </div>
+    <div>
+      <div class="chat" id="chat-virada" role="img" aria-label="A mesma conversa de exemplo com as mensagens do kit: a escola responde rápido, pergunta sobre o aluno, passa o valor com um convite e a mãe marca a aula experimental.">
+        <div class="chat-topo">
+          <span class="avatar a1">C</span>
+          <div><strong>Carla (mãe do Pedro)</strong><span class="st">online</span></div>
+        </div>
+        <div class="chat-corpo">
+          <p class="dia">Segunda-feira</p>
+          <div class="msg in">Oi, boa tarde! Quanto é a mensalidade do inglês pro meu filho? Ele tem 9 anos<span class="meta">14:02</span></div>
+          <div class="msg out" data-p>Oi, Carla! Aqui é a Bia, da Escola Horizonte. Já te passo os valores. Antes, me conta: o Pedro já fez inglês ou seria a primeira vez?<span class="meta">14:04 <svg class="vv lido" aria-hidden="true"><use href="#vv"/></svg></span></div>
+          <div class="msg in" data-p>Primeira vez. Ele vê muito vídeo em inglês e quer aprender<span class="meta">14:05</span></div>
+          <div class="msg out" data-p>Que bom, quem já gosta pega rápido. Pra idade dele temos a turma Kids, terça e quinta às 17h. Fica 12x de R$ 389, com material incluso. Quer trazer o Pedro pra uma aula experimental na quinta, sem compromisso?<span class="meta">14:06 <svg class="vv lido" aria-hidden="true"><use href="#vv"/></svg></span></div>
+          <div class="msg in" data-p>Quero sim! Quinta às 17h pode ser<span class="meta">14:08</span></div>
+          <p class="marcada" data-p><svg class="vv" aria-hidden="true"><use href="#vv"/></svg> Aula experimental marcada</p>
+        </div>
+      </div>
+      <p class="nota-ex">Conversas de exemplo, com nomes e valores fictícios.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PARA QUEM É -->
+<section class="quem">
+  <div class="c quem-grade">
+    <div class="caixa" aria-label="Exemplo de lista de conversas paradas no WhatsApp de uma escola">
+      <div class="caixa-topo">Conversas <small>5 paradas</small></div>
+      <div class="contato"><span class="avatar a1">C</span><strong>Carla (mãe do Pedro)</strong><time>há 6 dias</time><p><svg class="vv" aria-hidden="true"><use href="#vv"/></svg><span>A mensalidade é R$ 389 e a matrícula…</span></p></div>
+      <div class="contato"><span class="avatar a2">R</span><strong>Rafael (violão, sábado)</strong><time>há 9 dias</time><p><span>Vou ver com minha esposa e te aviso</span></p></div>
+      <div class="contato"><span class="avatar a3">L</span><strong>Dona Lúcia (avó da Sofia)</strong><time>ontem</time><p><svg class="vv" aria-hidden="true"><use href="#vv"/></svg><span>Esperamos vocês às 16h pra aula experimental!</span></p></div>
+      <div class="contato"><span class="avatar a4">M</span><strong>Marcos (futsal sub-11)</strong><time>há 4 dias</time><p><span>Tá caro, vou pensar</span></p></div>
+      <div class="contato"><span class="avatar a5">J</span><strong>Juliana (curso de Excel)</strong><time>há 12 dias</time><p><span>Tô vendo outras escolas também</span></p></div>
+    </div>
+    <div>
+      <h2>Se o WhatsApp da sua escola está assim, o kit é para você.</h2>
+      <p class="lead">Feito para quem responde os contatos no meio de mil outras tarefas, quase sempre sem treino de vendas: dono, diretor, coordenador comercial, secretária.</p>
+      <ul class="tipos" aria-label="Tipos de escola atendidos">
+        <li>Escolas de idiomas</li><li>Reforço escolar</li><li>Escolas infantis</li><li>Cursos livres e profissionalizantes</li><li>Música, dança e artes</li><li>Escolinhas esportivas</li>
+      </ul>
+      <p class="frase">Sua secretária não precisa virar vendedora. Precisa da <span class="az">mensagem certa.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- O QUE VEM -->
+<section class="kit" id="kit">
+  <div class="c">
+    <h2>O que vem no kit</h2>
+    <p class="lead">Seis peças que trabalham juntas e dois bônus. Tudo liberado na hora, em um pagamento só.</p>
+
+    <div class="itens">
+      <article class="item">
+        <div class="item-cab"><h3>Guia Visualizou, Matriculou</h3><span class="tag">PDF</span></div>
+        <div>
+          <p>Os 7 momentos da conversa de matrícula, com <b>120 mensagens prontas</b> para copiar e colar.</p>
+          <ol class="momentos">
+            <li>Primeira resposta em 5 minutos</li>
+            <li>Descobrir antes de oferecer</li>
+            <li>Falar o valor sem perder a pessoa</li>
+            <li>Convite para aula experimental ou visita</li>
+            <li>Confirmação e anti-falta</li>
+            <li>Objeções: “tá caro”, “vou pensar”, “vou falar com…”</li>
+            <li>Fechamento e retorno de quem sumiu</li>
+          </ol>
+        </div>
+      </article>
+      <article class="item">
+        <div class="item-cab"><h3>Versões por tipo de escola</h3><span class="tag">5 versões</span></div>
+        <p>Idiomas, reforço e escola infantil, cursos livres e profissionalizantes, música, dança e artes, esportes. A mensagem já chega falando de turma, de aula experimental e de quem decide em casa.</p>
+      </article>
+      <article class="item">
+        <div class="item-cab"><h3>Cérebro da Secretaria</h3><span class="tag">Prompt + 25 apoios</span></div>
+        <p>Um prompt-mestre que ensina o ChatGPT (ou o Claude, ou o Gemini) tudo sobre a <b>sua</b> escola. Depois disso, ele escreve as respostas no seu tom. Vem com <b>25 prompts</b> de apoio.</p>
+      </article>
+      <article class="item">
+        <div class="item-cab"><h3>Gerador de Mensagens</h3><span class="tag">Página web</span></div>
+        <p>Você preenche nome da escola, curso, valores e horários. As 120 mensagens saem com os seus dados, cada uma com botão de copiar.</p>
+      </article>
+      <article class="item">
+        <div class="item-cab"><h3>Atalhos do WhatsApp Business</h3><span class="tag">30 respostas rápidas</span></div>
+        <p>As 30 respostas mais usadas no formato de resposta rápida: você digita <span class="atalho">/valor</span> ou <span class="atalho">/experimental</span> e a mensagem aparece. Com o passo a passo para cadastrar.</p>
+      </article>
+      <article class="item">
+        <div class="item-cab"><h3>Planilha Ninguém Some</h3><span class="tag">Planilha</span></div>
+        <p>Controle de contatos e de retorno. Ela mostra quem chamar hoje e quem volta em D+1, D+3, D+7 e D+15.</p>
+      </article>
+      <article class="item">
+        <div class="item-cab"><h3>Calendário Volta às Aulas</h3><span class="tag bonus">Bônus</span></div>
+        <p>Mensagens datadas de dezembro a fevereiro, para a temporada de matrícula e rematrícula.</p>
+      </article>
+      <article class="item">
+        <div class="item-cab"><h3>Quando a IA não deve responder</h3><span class="tag bonus">Bônus</span></div>
+        <p>A lista de situações em que a conversa precisa sair da IA e ir para uma pessoa.</p>
+      </article>
+    </div>
+
+    <div class="oferta">
+      <div>
+        <h3>O kit completo, uma vez só.</h3>
+        <div class="preco" style="margin-top:22px"><strong><small>R$</small>37</strong><span>à vista<br>Pix ou cartão</span></div>
+      </div>
+      <a class="btn cta" href="#checkout-kiwify" data-checkout>Quero o kit por R$ 37 <svg class="vv" aria-hidden="true"><use href="#vv"/></svg></a>
+      <p class="micro">Pagamento único pela Kiwify. O acesso chega no seu e-mail assim que o pagamento é aprovado. Garantia de 7 dias.</p>
+    </div>
+  </div>
+</section>
+
+<!-- POR DENTRO -->
+<section class="dentro">
+  <div class="c">
+    <h2>Quatro das 120, do jeito que estão no kit.</h2>
+    <p class="lead">Curtas e educadas, do jeito que brasileiro escreve no WhatsApp. As partes sublinhadas são os campos que o Gerador troca pelos dados da sua escola.</p>
+    <div class="exemplos">
+      <div class="ex">
+        <div class="ex-cab"><b>O valor completo <em>/valor</em></b><span>Momento 3. Quando perguntam o preço logo de cara.</span></div>
+        <div class="msg out">Claro, <span class="var">{responsavel}</span>! <span class="var">{curso}</span> fica assim:
+• Matrícula: <span class="var">{matricula}</span>
+• Valor: <span class="var">{valor}</span>
+E aqui você conta com <span class="var">{diferencial}</span>.
+Quer que eu te mostre os horários que temos pra <span class="var">{aluno}</span>?<span class="meta">10:12 <svg class="vv lido" aria-hidden="true"><use href="#vv"/></svg></span></div>
+      </div>
+      <div class="ex">
+        <div class="ex-cab"><b>Confirmação na véspera <em>/confirma</em></b><span>Momento 5. Um dia antes da aula experimental.</span></div>
+        <div class="msg out">Oi, <span class="var">{responsavel}</span>! Passando pra confirmar a aula experimental de <span class="var">{aluno}</span> amanhã, <span class="var">{dia_hora}</span>.
+Tá tudo certo por aí? Me responde com um 👍 que eu já aviso o professor.<span class="meta">16:30 <svg class="vv lido" aria-hidden="true"><use href="#vv"/></svg></span></div>
+      </div>
+      <div class="ex">
+        <div class="ex-cab"><b>“Vou falar com meu marido”</b><span>Momento 6. Quando a decisão depende de outra pessoa.</span></div>
+        <div class="msg out">Claro, <span class="var">{responsavel}</span>, decisão assim é bom tomar junto. Quer que eu te mande um resumo curtinho com valor e horários pra você mostrar pra ele? Fica mais fácil do que explicar de cabeça.<span class="meta">11:48 <svg class="vv lido" aria-hidden="true"><use href="#vv"/></svg></span></div>
+      </div>
+      <div class="ex">
+        <div class="ex-cab"><b>A última mensagem</b><span>Momento 7. No D+15, para encerrar com respeito.</span></div>
+        <div class="msg out">Oi, <span class="var">{responsavel}</span>! Essa é minha última mensagem sobre a matrícula do <span class="var">{aluno}</span>, pra não te incomodar. Se ainda fizer sentido, é só responder aqui que eu retomo de onde paramos. Se não for o momento, tudo bem. A <span class="var">{escola}</span> fica à disposição.<span class="meta">09:05 <svg class="vv lido" aria-hidden="true"><use href="#vv"/></svg></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GERADOR -->
+<section class="gerador" id="gerador">
+  <div class="c gerador-grade">
+    <div>
+      <h2>Digite o nome da sua escola.</h2>
+      <p class="lead">Esta é uma amostra do Gerador de Mensagens, com 2 das 120. No kit, você preenche também curso, valores, horários e endereço, e todas saem prontas para copiar.</p>
+      <div class="campos">
+        <div class="campo"><label for="g-escola">Nome da escola</label><input id="g-escola" type="text" inputmode="text" autocomplete="organization" maxlength="40" placeholder="Escola Horizonte"></div>
+        <div class="campo"><label for="g-atendente">Quem atende o WhatsApp</label><input id="g-atendente" type="text" autocomplete="given-name" maxlength="24" placeholder="Bia"></div>
+      </div>
+      <p class="micro" style="margin-top:14px">Nada do que você digita aqui é enviado ou guardado. Funciona só no seu aparelho.</p>
+    </div>
+    <div class="saida" aria-live="polite">
+      <div class="saida-item">
+        <p class="rot"><b>Boas-vindas com pergunta</b> · Momento 1</p>
+        <div class="msg out" id="g-m1">Oi! Aqui é a <span class="var vivo" data-v="atendente">Bia</span>, da <span class="var vivo" data-v="escola">Escola Horizonte</span>. Que bom que você chamou! Já te passo os valores. Antes, me conta: o curso é pra você ou pra outra pessoa?<span class="meta">agora <svg class="vv lido" aria-hidden="true"><use href="#vv"/></svg></span></div>
+        <button class="copiar" type="button" data-copiar="g-m1">Copiar mensagem</button>
+      </div>
+      <div class="saida-item">
+        <p class="rot"><b>Retorno de quem sumiu</b> · Momento 7, D+3</p>
+        <div class="msg out" id="g-m2">Oi! É a <span class="var vivo" data-v="atendente">Bia</span>, da <span class="var vivo" data-v="escola">Escola Horizonte</span>. Fiquei de te dar um retorno sobre a aula experimental. Ainda faz sentido pra vocês? Se preferir, te mando os horários desta semana.<span class="meta">agora <svg class="vv lido" aria-hidden="true"><use href="#vv"/></svg></span></div>
+        <button class="copiar" type="button" data-copiar="g-m2">Copiar mensagem</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUEM FEZ -->
+<section class="autor">
+  <div class="c autor-grade">
+    <div>
+      <h2>Escrito por quem responde esse WhatsApp todo dia.</h2>
+      <p class="lead">Eu sou o Fabio. Dirijo uma escola de idiomas em Fortaleza e opero há meses um robô de IA que atende os contatos da escola no WhatsApp. As mensagens do kit saíram dessa rotina, com as perguntas que chegam de verdade.</p>
+      <div class="autor-id">
+        <figure class="autor-foto"></figure><!-- [FABIO: foto] coloque <img src="fabio.jpg" alt="Fabio" width="56" height="56" style="border-radius:50%"> dentro do <figure> acima e apague o <span class="avatar"> abaixo -->
+        <span class="avatar">F</span>
+        <div><strong>Fabio</strong><span>Diretor de escola de idiomas, Fortaleza</span></div>
+      </div>
+      <p class="autor-extra"></p><!-- [FABIO: foto e 2 linhas sobre você] escreva as 2 linhas dentro do <p class="autor-extra"> acima; enquanto estiver vazio, ele não aparece -->
+    </div>
+    <ul class="difs">
+      <li><b>Feito só para matrícula.</b><span>Aula experimental, falta, pai e mãe que decidem juntos, rematrícula. Kit genérico de vendas não fala disso.</span></li>
+      <li><b>Vai além do PDF.</b><span>Tem gerador que coloca os dados da sua escola, atalhos no formato do WhatsApp Business e um prompt que monta o cérebro do atendimento.</span></li>
+      <li><b>Mensagem honesta.</b><span>Nenhuma vaga falsa, nenhum desconto inventado. A pessoa só recebe mensagem se chamou primeiro, e a última sempre dá a saída.</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- A CONTA -->
+<section class="conta">
+  <div class="c conta-grade">
+    <div>
+      <h2>Uma matrícula recuperada paga o kit várias vezes.</h2>
+      <p class="lead">Faça a conta com o número da sua escola. Basta uma conversa que ia morrer no “visualizado” virar matrícula, e as mensagens continuam com você nas próximas temporadas.</p>
+    </div>
+    <div class="calc">
+      <div class="campo"><label for="c-parcela">Quanto é a parcela na sua escola?</label><i>R$</i><input id="c-parcela" type="text" inputmode="numeric" maxlength="6" value="350" aria-describedby="c-saida"></div>
+      <output id="c-saida" for="c-parcela">Em 12 meses, um aluno representa <b>R$ 4.200</b>O kit custa R$ 37, uma vez. Essa matrícula paga o kit 113 vezes.</output>
+    </div>
+  </div>
+</section>
+
+<!-- GARANTIA -->
+<section class="garantia">
+  <div class="c">
+    <div class="garantia-bloco">
+      <h2>7 dias para usar. Não serviu, <span>o dinheiro volta.</span></h2>
+      <div>
+        <p class="lead">Baixe tudo, use as mensagens com os contatos da sua escola. Se em até 7 dias depois da compra você achar que não serve, peça o reembolso pela própria Kiwify e recebe os R$ 37 de volta. Ninguém vai pedir explicação.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PERGUNTAS -->
+<section class="faq" id="perguntas">
+  <div class="c faq-grade">
+    <h2>Perguntas que chegam antes da compra</h2>
+    <div>
+      <details open>
+        <summary>Funciona para a minha escola?</summary>
+        <p>O kit foi escrito para escolas de idiomas, reforço escolar, escolas infantis, cursos livres e profissionalizantes, música, dança, artes e escolinhas esportivas. As mensagens vêm em versões por tipo de escola, e o Gerador coloca o nome, o curso, os valores e os horários da sua. Se a sua escola recebe contato pelo WhatsApp perguntando preço, serve.</p>
+      </details>
+      <details>
+        <summary>Preciso de ChatGPT pago?</summary>
+        <p>Não. As 120 mensagens, os atalhos e a planilha funcionam sem IA nenhuma: é copiar e colar. O Cérebro da Secretaria e os 25 prompts foram feitos para rodar na versão gratuita do ChatGPT, do Claude ou do Gemini.</p>
+      </details>
+      <details>
+        <summary>É um robô que responde sozinho?</summary>
+        <p>Não. É material para uma pessoa usar: quem envia a mensagem é você ou a sua secretária, pelo WhatsApp que a escola já tem. O bônus “Quando a IA não deve responder” é para quem já usa ou pretende usar IA no atendimento.</p>
+      </details>
+      <details>
+        <summary>Como eu recebo?</summary>
+        <p>Por e-mail, logo depois que o pagamento é aprovado. A Kiwify envia o link de acesso para o e-mail que você usou na compra. Pix libera na hora. Tudo é digital, nada chega pelo correio.</p>
+      </details>
+      <details>
+        <summary>Serve para a secretária usar?</summary>
+        <p>Foi pensado para ela. As mensagens estão organizadas pelo momento da conversa, os atalhos ficam dentro do WhatsApp Business e a planilha mostra quem chamar em cada dia. Ela não precisa de curso de vendas para começar.</p>
+      </details>
+      <details>
+        <summary>E se eu não gostar?</summary>
+        <p>Você tem 7 dias de garantia. Peça o reembolso pela Kiwify dentro desse prazo e recebe o valor integral de volta.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CHAMADA FINAL -->
+<section class="final">
+  <div class="c">
+    <h2>Em janeiro o WhatsApp da escola enche. Chegue com a <span class="az">resposta pronta.</span></h2>
+    <p class="lead">Dezembro e janeiro são a temporada de matrícula e rematrícula de 2027. O kit completo, com as 120 mensagens, o gerador, os atalhos, os prompts, a planilha e os dois bônus, sai por R$ 37.</p>
+    <a class="btn cta" href="#checkout-kiwify" data-checkout>Quero o kit por R$ 37 <svg class="vv" aria-hidden="true"><use href="#vv"/></svg></a>
+    <p class="micro"><b>Pagamento único.</b> Pix ou cartão, acesso imediato e 7 dias de garantia.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="c">
+    <a class="logo" href="#" aria-label="Visualizou, Fechou"><i>visualizou,</i> fechou <svg class="vv" aria-hidden="true"><use href="#vv"/></svg></a>
+    <nav aria-label="Rodapé"><a href="termos.html">Termos de uso</a><a href="privacidade.html">Política de privacidade</a></nav>
+    <p>Visualizou, Matriculou é um produto digital. Responsável: Studio Valp, Fortaleza, CE. Contato pelo WhatsApp (85) 99617-0249. Pagamento processado pela Kiwify.</p>
+    <p>As conversas desta página são exemplos com nomes e valores fictícios. O material ajuda no atendimento, e o resultado depende do uso que cada escola faz dele. Este site não é afiliado ao WhatsApp, ao Facebook ou à Meta.</p>
+  </div>
+</footer>
+
+<div class="barra fora" id="barra">
+  <div><strong>R$ 37</strong><span>pagamento único</span></div>
+  <a class="btn" href="#checkout-kiwify" data-checkout>Quero o kit</a>
+</div>
+
+<script>
+/* ============================================================
+   FABIO: troque o valor abaixo pelo link do checkout da Kiwify.
+   É o único lugar. Todos os botões de compra usam esta constante.
+   ============================================================ */
+const CHECKOUT_URL = "#checkout-kiwify";
+
+(function () {
+  var d = document;
+  d.querySelectorAll("[data-checkout]").forEach(function (a) { a.href = CHECKOUT_URL; });
+
+  /* barra fixa: some enquanto um botão principal está na tela */
+  var barra = d.getElementById("barra");
+  if ("IntersectionObserver" in window) {
+    var visiveis = new Set();
+    var ob = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { e.isIntersecting ? visiveis.add(e.target) : visiveis.delete(e.target); });
+      barra.classList.toggle("fora", visiveis.size > 0);
+    });
+    d.querySelectorAll(".cta").forEach(function (b) { ob.observe(b); });
+  } else { barra.classList.remove("fora"); }
+
+  /* gerador ao vivo */
+  var padrao = { escola: "Escola Horizonte", atendente: "Bia" };
+  function ligar(id, chave) {
+    var campo = d.getElementById(id);
+    campo.addEventListener("input", function () {
+      var v = campo.value.replace(/\s+/g, " ").trim() || padrao[chave];
+      d.querySelectorAll('[data-v="' + chave + '"]').forEach(function (s) {
+        s.textContent = v;
+        s.classList.add("pisca");
+        requestAnimationFrame(function () { requestAnimationFrame(function () { s.classList.remove("pisca"); }); });
+      });
+    });
+  }
+  ligar("g-escola", "escola"); ligar("g-atendente", "atendente");
+
+  d.querySelectorAll("[data-copiar]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var msg = d.getElementById(b.dataset.copiar).cloneNode(true);
+      msg.querySelector(".meta").remove();
+      var texto = msg.textContent.trim();
+      function ok() { b.textContent = "Copiado"; b.classList.add("ok"); setTimeout(function () { b.textContent = "Copiar mensagem"; b.classList.remove("ok"); }, 1800); }
+      function reserva() { var t = d.createElement("textarea"); t.value = texto; t.style.position = "fixed"; t.style.opacity = "0"; d.body.appendChild(t); t.select(); try { d.execCommand("copy"); ok(); } catch (e) { b.textContent = "Selecione e copie"; } t.remove(); }
+      if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(texto).then(ok, reserva); else reserva();
+    });
+  });
+
+  /* a conta */
+  var parcela = d.getElementById("c-parcela"), saida = d.getElementById("c-saida");
+  var real = new Intl.NumberFormat("pt-BR");
+  function conta() {
+    var n = parseInt(parcela.value.replace(/\D/g, ""), 10);
+    saida.textContent = "";
+    if (!n) { saida.textContent = "Digite o valor da parcela para ver a conta."; return; }
+    var ano = n * 12, vezes = Math.floor(ano / 37);
+    saida.append("Em 12 meses, um aluno representa ");
+    var b = d.createElement("b"); b.textContent = "R$ " + real.format(ano); saida.append(b);
+    saida.append(vezes >= 2 ? "O kit custa R$ 37, uma vez. Essa matrícula paga o kit " + real.format(vezes) + " vezes." : "O kit custa R$ 37, uma vez.");
+  }
+  parcela.addEventListener("input", conta); conta();
+
+  /* conversas animadas. O padrão do HTML é tudo visível: sem script ou com
+     movimento reduzido, a página já mostra o estado final. */
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  function depois(ms, f) { setTimeout(f, ms); }
+
+  var dor = d.getElementById("chat-dor");
+  var vv = dor.querySelector("[data-vv]"), pontos = dor.querySelector("[data-pontos]"), st = dor.querySelector("[data-st]");
+  var partes = dor.querySelectorAll("[data-p]"), stFinal = st.textContent;
+  dor.classList.add("tocar"); vv.classList.remove("lido"); st.textContent = "online";
+  depois(500, function () { partes[0].classList.add("on"); });
+  depois(1300, function () { vv.classList.add("lido"); });
+  depois(1700, function () { pontos.classList.add("on"); st.textContent = "digitando…"; });
+  depois(2700, function () { pontos.classList.remove("on"); st.textContent = stFinal; });
+  depois(2900, function () { partes[1].classList.add("on"); });
+  depois(3600, function () { dor.classList.remove("tocar"); });
+
+  var virada = d.getElementById("chat-virada");
+  if (!("IntersectionObserver" in window)) return;
+  var ps = virada.querySelectorAll("[data-p]");
+  virada.classList.add("tocar");
+  var solto = false;
+  function tocar() {
+    if (solto) return; solto = true;
+    ps.forEach(function (p, i) { depois(250 + i * 480, function () { p.classList.add("on"); }); });
+  }
+  new IntersectionObserver(function (es, o) {
+    if (es[0].isIntersecting) { tocar(); o.disconnect(); }
+  }, { threshold: 0.25 }).observe(virada);
+  /* rede de segurança: nunca deixar a conversa escondida */
+  depois(3400, function () { if (!solto) { virada.classList.remove("tocar"); } });
+})();
+</script>
+</body>
+</html>
